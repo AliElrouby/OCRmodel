@@ -1,0 +1,110 @@
+KeyboardInterrupt
+(.venv) PS C:\Users\Asus\OneDrive\Desktop\PaddleOCR-3.7.0\PaddleOCR-3.7.0> & c:\Users\Asus\OneDrive\Desktop\PaddleOCR-3.7.0\PaddleOCR-3.7.0\.venv\Scripts\python.exe c:/Users/Asus/OneDrive/Desktop/PaddleOCR-3.7.0/PaddleOCR-3.7.0/Test_performance/test_tiny_final.py
+
+Found all 20 invoices.
+
+====================================================================================================
+PP-OCRv6 SMALL
+====================================================================================================
+INFO: Could not find files for the given pattern(s).
+C:\Users\Asus\OneDrive\Desktop\PaddleOCR-3.7.0\PaddleOCR-3.7.0\.venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv6_small_det', None, 'onnxruntime')
+Model files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\Asus\.paddlex\official_models\PP-OCRv6_small_det_onnx`.
+Creating model: ('PP-OCRv6_small_rec', None, 'onnxruntime')
+Model files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\Asus\.paddlex\official_models\PP-OCRv6_small_rec_onnx`.
+Model load : 1.84s
+Warm-up    : 2.53s
+
+01 | 6984bad10f763d83586fdd2d | Time:   2.45s | CER:   2.60% | WER:   8.02% | Accuracy:  97.40%
+02 | 6984bad10f763d83586fdd2e | Time:   2.02s | CER:   1.66% | WER:   7.34% | Accuracy:  98.34%
+03 | 6984bad10f763d83586fdd2f | Time:   2.23s | CER:   1.86% | WER:   9.52% | Accuracy:  98.14%
+04 | 6984bad10f763d83586fdd3a | Time:   2.05s | CER:   2.67% | WER:  12.62% | Accuracy:  97.33%
+05 | 6984bad10f763d83586fdd3b | Time:   1.91s | CER:   0.92% | WER:   4.40% | Accuracy:  99.08%
+06 | 6984bad10f763d83586fdd3c | Time:   2.78s | CER:   1.51% | WER:   5.94% | Accuracy:  98.49%
+07 | 6984bad10f763d83586fdd3d | Time:   2.49s | CER:   2.15% | WER:   7.60% | Accuracy:  97.85%
+08 | 6984bad10f763d83586fdd3e | Time:   1.95s | CER:   2.05% | WER:  12.90% | Accuracy:  97.95%
+09 | 6984bad10f763d83586fdd3f | Time:   2.16s | CER:   1.11% | WER:   8.26% | Accuracy:  98.89%
+10 | 6984bad10f763d83586fdd4a | Time:   2.42s | CER:   1.80% | WER:   9.93% | Accuracy:  98.20%
+11 | 6984bad10f763d83586fdd4d | Time:   2.11s | CER:   0.99% | WER:   5.65% | Accuracy:  99.01%
+12 | 6984bad10f763d83586fdd4e | Time:   1.82s | CER:   1.39% | WER:   7.95% | Accuracy:  98.61%
+13 | 6984bad10f763d83586fdd4f | Time:   2.01s | CER:   1.06% | WER:   8.11% | Accuracy:  98.94%
+14 | 6984bad10f763d83586fdd5a | Time:   1.85s | CER:   1.63% | WER:  13.10% | Accuracy:  98.37%
+15 | 6984bad10f763d83586fdd5b | Time:   1.82s | CER:   1.36% | WER:  11.63% | Accuracy:  98.64%
+16 | 6984bad10f763d83586fdd5c | Time:   2.52s | CER:   1.96% | WER:   8.93% | Accuracy:  98.04%
+17 | 6984bad10f763d83586fdd5d | Time:   1.82s | CER:   2.11% | WER:  12.79% | Accuracy:  97.89%
+18 | 6984bad10f763d83586fdd5e | Time:   2.04s | CER:   1.03% | WER:   7.02% | Accuracy:  98.97%
+19 | 6984bad10f763d83586fdd5f | Time:   2.86s | CER:   2.24% | WER:   8.61% | Accuracy:  97.76%
+20 | 6984bad10f763d83586fdd6a | Time:   2.38s | CER:   1.45% | WER:   7.69% | Accuracy:  98.55%
+
+--- MODEL SUMMARY ---
+CER                  : 1.73%
+WER                  : 8.62%
+Character Accuracy   : 98.27%
+
+Model Load Time      : 1.84s
+Warm-up Time         : 2.53s
+Average Inference    : 2.18s
+Fastest Inference    : 1.82s
+Slowest Inference    : 2.86s
+20 Images Inference  : 43.70s
+Total Model Runtime  : 51.38s
+
+====================================================================================================
+PP-OCRv6 TINY
+====================================================================================================
+Creating model: ('PP-OCRv6_tiny_det', None, 'onnxruntime')
+Model files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\Asus\.paddlex\official_models\PP-OCRv6_tiny_det_onnx`.
+Creating model: ('PP-OCRv6_tiny_rec', None, 'onnxruntime')
+Model files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\Asus\.paddlex\official_models\PP-OCRv6_tiny_rec_onnx`.
+Model load : 0.35s
+Warm-up    : 0.89s
+
+01 | 6984bad10f763d83586fdd2d | Time:   0.90s | CER:   2.92% | WER:  11.11% | Accuracy:  97.08%
+02 | 6984bad10f763d83586fdd2e | Time:   0.77s | CER:   1.96% | WER:  10.09% | Accuracy:  98.04%
+03 | 6984bad10f763d83586fdd2f | Time:   0.78s | CER:   1.86% | WER:   8.73% | Accuracy:  98.14%
+04 | 6984bad10f763d83586fdd3a | Time:   0.75s | CER:   2.36% | WER:   7.77% | Accuracy:  97.64%
+05 | 6984bad10f763d83586fdd3b | Time:   0.73s | CER:   1.29% | WER:   6.59% | Accuracy:  98.71%
+06 | 6984bad10f763d83586fdd3c | Time:   1.01s | CER:   2.02% | WER:   9.90% | Accuracy:  97.98%
+07 | 6984bad10f763d83586fdd3d | Time:   0.89s | CER:   2.56% | WER:  11.11% | Accuracy:  97.44%
+08 | 6984bad10f763d83586fdd3e | Time:   0.75s | CER:   1.87% | WER:   8.60% | Accuracy:  98.13%
+09 | 6984bad10f763d83586fdd3f | Time:   0.81s | CER:   1.39% | WER:   9.92% | Accuracy:  98.61%
+10 | 6984bad10f763d83586fdd4a | Time:   0.84s | CER:   1.80% | WER:   9.27% | Accuracy:  98.20%
+11 | 6984bad10f763d83586fdd4d | Time:   0.78s | CER:   1.13% | WER:   6.45% | Accuracy:  98.87%
+12 | 6984bad10f763d83586fdd4e | Time:   0.74s | CER:   1.78% | WER:  11.36% | Accuracy:  98.22%
+13 | 6984bad10f763d83586fdd4f | Time:   0.75s | CER:   1.37% | WER:  10.81% | Accuracy:  98.63%
+14 | 6984bad10f763d83586fdd5a | Time:   0.71s | CER:   1.83% | WER:  13.10% | Accuracy:  98.17%
+15 | 6984bad10f763d83586fdd5b | Time:   0.72s | CER:   1.17% | WER:   6.98% | Accuracy:  98.83%
+16 | 6984bad10f763d83586fdd5c | Time:   0.95s | CER:   1.75% | WER:   6.55% | Accuracy:  98.25%
+17 | 6984bad10f763d83586fdd5d | Time:   0.78s | CER:   1.53% | WER:   5.81% | Accuracy:  98.47%
+18 | 6984bad10f763d83586fdd5e | Time:   0.76s | CER:   1.32% | WER:   9.65% | Accuracy:  98.68%
+19 | 6984bad10f763d83586fdd5f | Time:   0.96s | CER:   2.15% | WER:   8.13% | Accuracy:  97.85%
+20 | 6984bad10f763d83586fdd6a | Time:   0.81s | CER:   2.03% | WER:  11.97% | Accuracy:  97.97%
+
+--- MODEL SUMMARY ---
+CER                  : 1.87%
+WER                  : 9.22%
+Character Accuracy   : 98.13%
+
+Model Load Time      : 0.35s
+Warm-up Time         : 0.89s
+Average Inference    : 0.81s
+Fastest Inference    : 0.71s
+Slowest Inference    : 1.01s
+20 Images Inference  : 16.17s
+Total Model Runtime  : 21.02s
+
+
+=========================================================================================================
+FINAL SMALL vs TINY COMPARISON - 20 INVOICES
+=========================================================================================================
+MODEL            CER       WER       ACC        LOAD      WARMUP     AVG INF     TOTAL INF
+---------------------------------------------------------------------------------------------------------
+SMALL          1.73%     8.62%    98.27%       1.84s       2.53s       2.18s        43.70s
+TINY           1.87%     9.22%    98.13%       0.35s       0.89s       0.81s        16.17s
+=========================================================================================================
+
+Best Accuracy : SMALL | CER 1.73% | WER 8.62% | Accuracy 98.27%
+Fastest Model : TINY | Avg Inference 0.81s
+
+TOTAL SCRIPT RUNTIME: 72.43s

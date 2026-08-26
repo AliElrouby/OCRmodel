@@ -1,0 +1,355 @@
+{
+    "source": {
+        "type": "ocr",
+        "image": "C:\\Users\\Asus\\OneDrive\\Desktop\\PaddleOCR-3.7.0\\PaddleOCR-3.7.0\\Test_performance\\images\\6984bad10f763d83586fdd3f.jpg",
+        "ocr_model": "PP-OCRv6_tiny",
+        "engine": "onnxruntime",
+        "average_recognition_confidence": 0.9904556301923898
+    },
+    "ocr": {
+        "rec_texts": [
+            "Invoice no:76619276",
+            "Date of issue:",
+            "11/16/2011",
+            "Seller:",
+            "Client:",
+            "Bailey, Adams and Pacheco",
+            "Morgan Ltd",
+            "8114 Blake Course",
+            "8866 Brown Centers Suite 945",
+            "Shieldsshire, KS 95278",
+            "New Stephaniemouth, IN 94165",
+            "Tax ld: 988-86-2916",
+            "Tax ld: 971-85-8091",
+            "IBAN:GB22BWOK82952788901911",
+            "ITEMS",
+            "No.",
+            "Description",
+            "Qty",
+            "UM",
+            "Net price",
+            "Net worth",
+            "VAT [%]",
+            "Gross",
+            "worth",
+            "1.",
+            "Vintage Metal Art Sculpture",
+            "5,00",
+            "each",
+            "25,98",
+            "129,90",
+            "10%",
+            "142,89",
+            "Carving Chef Wine Bottle Holder",
+            "and Display Tin Chef",
+            "2.",
+            "Gold Band Wine Glasses Clear",
+            "4,00",
+            "each",
+            "1,99",
+            "7,96",
+            "10%",
+            "8,76",
+            "glass round stems 2 12 ounce",
+            "elegant stems",
+            "3.",
+            "Galvanized Metal Wine Caddy",
+            "5,00",
+            "each",
+            "34,95",
+            "174,75",
+            "10%",
+            "192,23",
+            "SUMMARY",
+            "VAT [%]",
+            "Net worth",
+            "VAT",
+            "Gross worth",
+            "10%",
+            "312,61",
+            "31,26",
+            "343,87",
+            "Total",
+            "$ 312,61",
+            "$31,26",
+            "$343,87"
+        ],
+        "rec_scores": [
+            0.9985156059265137,
+            0.9956512451171875,
+            0.9998760223388672,
+            0.999794602394104,
+            0.9974938631057739,
+            0.9757025241851807,
+            0.9709606170654297,
+            0.9937412142753601,
+            0.9914688467979431,
+            0.9910796880722046,
+            0.9924214482307434,
+            0.9639596343040466,
+            0.9659975171089172,
+            0.9983855485916138,
+            0.9997231364250183,
+            0.9977588653564453,
+            0.9999120235443115,
+            0.9999756217002869,
+            0.9977084994316101,
+            0.9995194673538208,
+            0.9987707138061523,
+            0.9914267659187317,
+            0.9937170147895813,
+            0.9998891949653625,
+            0.9794487953186035,
+            0.996683657169342,
+            0.9997744560241699,
+            0.9999334812164307,
+            0.9998618960380554,
+            0.9998486638069153,
+            0.999600350856781,
+            0.9999495148658752,
+            0.9758447408676147,
+            0.9762248992919922,
+            0.9997967481613159,
+            0.9964990019798279,
+            0.9998922348022461,
+            0.9999504685401917,
+            0.9999169707298279,
+            0.9999330639839172,
+            0.925559937953949,
+            0.9998767375946045,
+            0.9937711358070374,
+            0.9687051773071289,
+            0.9998472929000854,
+            0.9957049489021301,
+            0.9996238350868225,
+            0.9999520778656006,
+            0.9999502301216125,
+            0.999718189239502,
+            0.8456199765205383,
+            0.9999299645423889,
+            0.9997668862342834,
+            0.9713292717933655,
+            0.9983681440353394,
+            0.9988073706626892,
+            0.9961758255958557,
+            0.9997200965881348,
+            0.9999448657035828,
+            0.9996752738952637,
+            0.9997532367706299,
+            0.9976078271865845,
+            0.9539943337440491,
+            0.9998940825462341,
+            0.9997106194496155
+        ],
+        "full_text": "Invoice no:76619276 Date of issue: 11/16/2011 Seller: Client: Bailey, Adams and Pacheco Morgan Ltd 8114 Blake Course 8866 Brown Centers Suite 945 Shieldsshire, KS 95278 New Stephaniemouth, IN 94165 Tax ld: 988-86-2916 Tax ld: 971-85-8091 IBAN:GB22BWOK82952788901911 ITEMS No. Description Qty UM Net price Net worth VAT [%] Gross worth 1. Vintage Metal Art Sculpture 5,00 each 25,98 129,90 10% 142,89 Carving Chef Wine Bottle Holder and Display Tin Chef 2. Gold Band Wine Glasses Clear 4,00 each 1,99 7,96 10% 8,76 glass round stems 2 12 ounce elegant stems 3. Galvanized Metal Wine Caddy 5,00 each 34,95 174,75 10% 192,23 SUMMARY VAT [%] Net worth VAT Gross worth 10% 312,61 31,26 343,87 Total $ 312,61 $31,26 $343,87"
+    },
+    "invoice": {
+        "invoice_number": "76619276",
+        "invoice_date": "2011-11-16",
+        "due_date": null,
+        "seller": {
+            "name": "Bailey, Adams and Pacheco",
+            "street": "8114 Blake Course",
+            "city_line": "Shieldsshire, KS 95278",
+            "tax_id": "988-86-2916",
+            "iban": "GB22BWOK82952788901911"
+        },
+        "client": {
+            "name": "Morgan Ltd",
+            "street": "8866 Brown Centers Suite 945",
+            "city_line": "New Stephaniemouth, IN 94165",
+            "tax_id": "971-85-8091"
+        },
+        "items": [
+            {
+                "line_number": 1,
+                "product_lookup": {
+                    "name": "Vintage Metal Art Sculpture Carving Chef Wine Bottle Holder and Display Tin Chef",
+                    "product_id": null
+                },
+                "name": "Vintage Metal Art Sculpture Carving Chef Wine Bottle Holder and Display Tin Chef",
+                "quantity": 5.0,
+                "uom": "each",
+                "price_unit": 25.98,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 129.9,
+                    "gross_worth": 142.89
+                }
+            },
+            {
+                "line_number": 2,
+                "product_lookup": {
+                    "name": "Gold Band Wine Glasses Clear glass round stems 2 12 ounce elegant stems",
+                    "product_id": null
+                },
+                "name": "Gold Band Wine Glasses Clear glass round stems 2 12 ounce elegant stems",
+                "quantity": 4.0,
+                "uom": "each",
+                "price_unit": 1.99,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 7.96,
+                    "gross_worth": 8.76
+                }
+            },
+            {
+                "line_number": 3,
+                "product_lookup": {
+                    "name": "Galvanized Metal Wine Caddy",
+                    "product_id": null
+                },
+                "name": "Galvanized Metal Wine Caddy",
+                "quantity": 5.0,
+                "uom": "each",
+                "price_unit": 34.95,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 174.75,
+                    "gross_worth": 192.23
+                }
+            }
+        ],
+        "summary": {
+            "vat_rate": 10.0,
+            "untaxed_amount": 312.61,
+            "tax_amount": 31.26,
+            "total": 343.87
+        }
+    },
+    "odoo_mapping": {
+        "model": "account.move",
+        "move_type": "out_invoice",
+        "partner": {
+            "field": "partner_id",
+            "partner_id": null,
+            "lookup": {
+                "name": "Morgan Ltd",
+                "vat": "971-85-8091",
+                "street": "8866 Brown Centers Suite 945",
+                "city_line": "New Stephaniemouth, IN 94165"
+            }
+        },
+        "invoice_date": "2011-11-16",
+        "invoice_date_due": null,
+        "journal": {
+            "field": "journal_id",
+            "journal_id": null,
+            "lookup": {
+                "name": "Customer Invoices",
+                "type": "sale"
+            }
+        },
+        "ref": "76619276",
+        "invoice_line_ids": [
+            {
+                "line_number": 1,
+                "product_lookup": {
+                    "name": "Vintage Metal Art Sculpture Carving Chef Wine Bottle Holder and Display Tin Chef",
+                    "product_id": null
+                },
+                "name": "Vintage Metal Art Sculpture Carving Chef Wine Bottle Holder and Display Tin Chef",
+                "quantity": 5.0,
+                "uom": "each",
+                "price_unit": 25.98,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 129.9,
+                    "gross_worth": 142.89
+                }
+            },
+            {
+                "line_number": 2,
+                "product_lookup": {
+                    "name": "Gold Band Wine Glasses Clear glass round stems 2 12 ounce elegant stems",
+                    "product_id": null
+                },
+                "name": "Gold Band Wine Glasses Clear glass round stems 2 12 ounce elegant stems",
+                "quantity": 4.0,
+                "uom": "each",
+                "price_unit": 1.99,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 7.96,
+                    "gross_worth": 8.76
+                }
+            },
+            {
+                "line_number": 3,
+                "product_lookup": {
+                    "name": "Galvanized Metal Wine Caddy",
+                    "product_id": null
+                },
+                "name": "Galvanized Metal Wine Caddy",
+                "quantity": 5.0,
+                "uom": "each",
+                "price_unit": 34.95,
+                "discount": 0.0,
+                "tax_lookup": {
+                    "rate": 10.0,
+                    "type": "sale",
+                    "tax_id": null
+                },
+                "account_lookup": {
+                    "account_id": null
+                },
+                "ocr_amounts": {
+                    "net_worth": 174.75,
+                    "gross_worth": 192.23
+                }
+            }
+        ],
+        "expected_totals": {
+            "amount_untaxed": 312.61,
+            "amount_tax": 31.26,
+            "amount_total": 343.87
+        }
+    },
+    "resolution_required": [
+        "partner_id",
+        "journal_id",
+        "product_id for each line",
+        "account_id for each line",
+        "tax_id for each line"
+    ]
+}
